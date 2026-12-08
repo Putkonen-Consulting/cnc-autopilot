@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+nc_programs/
+incoming/
+processed/
+needs_review/
